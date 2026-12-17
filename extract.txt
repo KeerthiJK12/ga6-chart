@@ -1,6 +1,6 @@
 1. While Q2 is open, choose Open your chart on the signed-in GA6 page.
-2. Copy the Assignment ID above Daily revenue into the JSON string field "assignment". Create an empty object called "values".
-3. Click each date button from D01 through D12. Confirm that the date in the readout beneath the buttons matches the selected date.
+2. Copy the Assignment ID below the Daily revenue heading into the JSON string field "assignment". Create an empty object called "values".
+3. Select Week 1 and click D01 through D06 in turn. Switch to Week 2 for D07 through D12. Confirm that the date in the readout beneath the buttons matches the selected date.
 4. Read the digits in the image beside USD visually. The text label alone omits the amount. Record the whole-dollar amount as a JSON integer under that date code in "values".
 5. Repeat from D12 back to D01 and compare every digit. Recheck any discrepancies on the chart.
 6. Confirm there are 12 distinct codes, each with an integer value. Save only "assignment" and "values" in report.json.
